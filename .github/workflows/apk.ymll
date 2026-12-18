@@ -1,0 +1,25 @@
+Atue como desenvolvedor Flutter sênior. Vou construir um app de catálogo de filmes, séries e animes em Flutter (Dart 3, Material 3, tema escuro).
+
+Contexto:
+- Já tenho uma tela inicial com categorias em carrosséis horizontais (MediaCard), AppBar com busca/perfil e BottomNavigationBar.
+- Metadados virão da API do TMDB (capas, sinopse, elenco, nota).
+- O conteúdo reproduzido será apenas de vídeos que tenho direito de distribuir (próprios, licenciados ou domínio público).
+
+Tarefa:
+1. Corrija o código atual e organize em pastas: models, services, screens, widgets.
+2. Crie um TmdbService com o pacote dio: filmes populares, séries em alta, busca e detalhes por ID.
+3. Use Riverpod para gerenciar estado, com estados de loading, erro e vazio.
+4. Faça a tela de detalhes (capa, sinopse, elenco, botão "Assistir").
+5. Adicione o player com video_player + chewie para uma URL de teste legal.
+6. Implemente downloads offline apenas para meu próprio conteúdo, com armazenamento local seguro.
+
+Requisitos:
+- A chave da API fica em .env (flutter_dotenv), nunca no código.
+- Use cached_network_image para as capas.
+- Código comentado em português, null-safe, sem avisos do flutter analyze.
+- Inclua pubspec.yaml atualizado, README.md e .gitignore para publicar no GitHub.
+
+Formato da resposta:
+- Primeiro a árvore de pastas.
+- Depois cada arquivo completo, em blocos de código separados.
+- No fim, os comandos para rodar o projeto.
